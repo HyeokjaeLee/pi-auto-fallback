@@ -1,0 +1,19 @@
+{
+  "name": "pi-auto-fallback",
+  "version": "0.1.0",
+  "description": "Pi extension: automatic model fallback chain with retry-then-switch and large context model switching for the main session",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HyeokjaeLee/pi-auto-fallback.git"
+  },
+  "pi": {
+    "extensions": ["./extensions"],
+    "skills": ["./skills"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
